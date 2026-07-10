@@ -26,6 +26,7 @@ pipeline {
             post {
                 success {
                     echo 'Now Archiving Artifact'
+					echo 'checking webhook'
                     archiveArtifacts artifacts: '**/target/*.war'
                 }
             }
